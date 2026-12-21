@@ -16,3 +16,6 @@ readability-lxml
 trafilatura
 requests>=2.31.0
 lxml>=5.0.0
+
+# Logging / debugging (optional but recommended)
+rich>=15.0.0
